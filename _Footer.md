@@ -1,0 +1,1 @@
+Official release thread [MyBB Group > Isango](https://mybb.group/Thread-Isango)
