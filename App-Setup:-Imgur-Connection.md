@@ -1,5 +1,6 @@
-Site owners need to create a 'web application' at Imgur developer portal first.
-https://api.imgur.com/oauth2/addclient
+Site owners need to create a 'web application' at Imgur developer portal first:
+
+`https://api.imgur.com/oauth2/addclient`
 
 On the Create App page:
 * Application name: Add a name for your new app.
