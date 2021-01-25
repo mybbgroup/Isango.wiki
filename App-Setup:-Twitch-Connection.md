@@ -1,4 +1,5 @@
-Site owners need to create a 'web application' at Twitch developer portal first.
+Site owners need to create a 'web application' at Twitch developer portal first:
+
 `https://dev.twitch.tv/console/apps/create`
 
 On the Create App page:
