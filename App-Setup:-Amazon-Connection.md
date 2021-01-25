@@ -9,7 +9,7 @@ On the Create App page:
 * Consent Logo Image (optional): Upload an icon for your app.
 Continue in a list of your apps to "Web Settings":
 * Allowed Origins: `https://yoursite.com`
-* Allowed Return URLs: `https://yoursite.com/member.php?action=login&gateway=discord`
+* Allowed Return URLs: `https://yoursite.com/member.php?action=login&gateway=amazon`
 
 Sample app screen should be like:
 
