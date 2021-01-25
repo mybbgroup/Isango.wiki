@@ -13,4 +13,4 @@ Sample app screen should be like:
 
 ![Imgur App Screen](https://i.imgur.com/UzMAWJX.png)
 
-Now grab the provided `Client ID` and `Client Secret` (it is also available on this page: `https://imgur.com/account/settings/apps`) and add it to your MyBB Isango plugin settings, hit "Save" button and you are done!
+Now grab the provided `Client ID` and `Client Secret` (also available on this page: `https://imgur.com/account/settings/apps`) and add it to your MyBB Isango plugin settings, hit "Save" button and you are done!
