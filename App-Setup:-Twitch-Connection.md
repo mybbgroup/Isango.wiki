@@ -9,6 +9,6 @@ On the Create App page:
 
 Sample app screen should be like:
 
-![Twitch App Screen]([img]https://i.imgur.com/c2UD1dM.png[/img])
+![Twitch App Screen](https://i.imgur.com/c2UD1dM.png)
 
 Now grab the provided `Client ID` and `Client Secret` (also available on this page: `https://dev.twitch.tv/console/apps`) and add it to your MyBB Isango plugin settings, hit "Save" button and you are done!
