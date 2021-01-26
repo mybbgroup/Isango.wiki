@@ -6,7 +6,7 @@ On the Create App page:
 * Application name: Add a name for your new app.
 * Homepage URL: `https://yoursite.com`
 * Application description (optional): Add a simple description for your app.
-* Authorization callback URL: `https://www.mybb.group/member.php?action=login&gateway=github`
+* Authorization callback URL: `https://yoursite.com/member.php?action=login&gateway=github`
 * In the next step you can upload your logo image (optional).
 
 Sample app screen should be like:
