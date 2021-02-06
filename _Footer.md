@@ -2,7 +2,7 @@ Official release thread [MyBB Group > Isango](https://mybb.group/Thread-Isango)
 
 ***
 
-**App Setups:**
+**App Setups tutorials:**
 
 * [Amazon](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Amazon-Connection)
 * [Discord](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Discord-Connection)
