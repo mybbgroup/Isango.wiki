@@ -2,7 +2,7 @@ Official release thread [MyBB Group > Isango](https://mybb.group/Thread-Isango)
 
 ***
 
-**App Setups tutorials:**
+## **App Setups tutorials:**
 
 * [Amazon](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Amazon-Connection)
 * [Discord](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Discord-Connection)
@@ -18,12 +18,12 @@ Official release thread [MyBB Group > Isango](https://mybb.group/Thread-Isango)
 * [Yahoo!](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Yahoo!-Connection)
 * [Yandex](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Yandex-Connection)
 
-* [Common settings for any Redirect Callback URL] (https://github.com/mybbgroup/Isango/wiki/Setting-the-Redirect---Callback-URL)
+* [Common settings for any Redirect Callback URL](https://github.com/mybbgroup/Isango/wiki/Setting-the-Redirect---Callback-URL)
 
 
 ***
 
-**Customization:**
+## **Customization:**
 
 * [Custom and predefined Buttons for login and register](https://github.com/mybbgroup/Isango/wiki/Buttons-for-login-register)
 * FontAwesome support and basic CSS tutorial
