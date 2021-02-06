@@ -8,8 +8,8 @@ On the Create App page:
 * App icon: Upload an icon for your app.
 * URL to app site: `https://yoursite.com`
 * Platform: select "Web services"
-* Callback URI: https://myousite.com/member.php?action=login&gateway=yandex
-* Permissions: in "Yandex.Passport.API" section check "Access to date of birth", "Access to email address", "Access to user avatar" and "Access to username, first name and surname, gender"
+* Callback URI: `https://myousite.com/member.php?action=login&gateway=yandex`
+* Permissions: in "Yandex.Passport.API" section check "Access to date of birth", "Access to email address", "Access to user avatar" and "Access to username, first name and surname, gender".
 
 Sample app screen should be like:
 
