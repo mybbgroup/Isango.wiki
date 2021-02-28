@@ -8,7 +8,7 @@ Official release thread [MyBB Group > Isango](https://mybb.group/Thread-Isango)
 * [Discord](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Discord-Connection)
 * Facebook - WIP
 * [GitHub](https://github.com/mybbgroup/Isango/wiki/App-Setup:-GitHub-Connection)
-* Google - WIP
+* [Google](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Google-Connection)
 * [Imgur](https://github.com/mybbgroup/Isango/wiki/App-Setup:-Imgur-Connection)
 * LinkedIn - WIP
 * Microsoft - WIP
