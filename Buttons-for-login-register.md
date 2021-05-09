@@ -8,3 +8,7 @@ You can use any of these three buttons set in your theme
 You can use your own buttons for login/register via Isango. Here is an example (Yahoo), use this code in any template:
 
 `<button title="Register/login via Yahoo account" onclick="location.href='member.php?action=login&gateway=yahoo';">Yahoo</button>`
+
+Simple links / button styled links also work:
+
+`<a class="button" href="member.php?action=login&gateway=yahoo" title="Register/login via Yahoo account">Yahoo</a>`
